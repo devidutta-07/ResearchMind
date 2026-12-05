@@ -17,7 +17,7 @@ grok_llm = ChatOpenAI(
 )
 
 writer_llm = ChatOpenRouter(
-    model="recursive/flint-v1.0:free",
+    model="recursive/flint-v1.1:free",
     temperature=0,
 )
 

@@ -12,7 +12,7 @@ from core.export import md_to_pdf_bytes, md_to_docx_bytes
 
 app = FastAPI(title="ResearchMind API")
 
-cors_origins = os.getenv("CORS_ORIGINS", "http://localhost:5173,http://localhost:5174,https://your-frontend.vercel.app").split(",")
+cors_origins = os.getenv("CORS_ORIGINS", "http://localhost:5173,http://localhost:5174,https://light-researchx.vercel.app/").split(",")
 app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in cors_origins],
                    allow_methods=["*"], allow_headers=["*"])
 
